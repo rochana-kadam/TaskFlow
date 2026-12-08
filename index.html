@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Personal Task Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#">
+        <span class="brand-mark">✓</span>
+        <span>taskflow<span class="brand-period">.</span></span>
+      </a>
+
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#dashboard"><span class="nav-icon">▦</span> Dashboard</a>
+        <a class="nav-link" href="#all-tasks"><span class="nav-icon">▤</span> All tasks <span class="nav-count">12</span></a>
+        <a class="nav-link" href="#pending"><span class="nav-icon">◷</span> Pending</a>
+        <a class="nav-link" href="#completed"><span class="nav-icon">☑</span> Completed</a>
+        <a class="nav-link" href="#history"><span class="nav-icon">↶</span> Task history</a>
+      </nav>
+
+      <div class="sidebar-divider"></div>
+      <div class="workspace-label">YOUR SPACE</div>
+      <a class="nav-link" href="#focus"><span class="nav-icon">✦</span> Focus mode</a>
+      <a class="nav-link" href="#settings"><span class="nav-icon">⚙</span> Settings</a>
+
+      <div class="sidebar-bottom">
+        <div class="tip-card">
+          <div class="tip-icon">✧</div>
+          <strong>Small steps add up.</strong>
+          <p>Stay consistent. Your progress is built one task at a time.</p>
+        </div>
+        <div class="profile">
+          <div class="avatar">Y</div>
+          <div class="profile-info"><strong>Your workspace</strong><span>Personal account</span></div>
+          <span class="profile-menu">···</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="dashboard">
+      <header class="topbar">
+        <div class="breadcrumb">Workspace <span>/</span> <strong>Dashboard</strong></div>
+        <div class="topbar-actions">
+          <span class="today-label">✦ &nbsp; Make today count</span>
+          <button class="icon-button" type="button" aria-label="Notifications">♧</button>
+          <div class="top-avatar">Y</div>
+        </div>
+      </header>
+
+      <section class="welcome-row">
+        <div>
+          <p class="eyebrow">TUESDAY, DECEMBER 08, 2026</p>
+          <h1>Good day! <span>✦</span></h1>
+          <p class="subtitle">A little progress each day adds up to big results.</p>
+        </div>
+        <button class="primary-button" type="button" onclick="document.getElementById('task-title').focus()">
+          <span>＋</span> Add new task
+        </button>
+      </section>
+
+      <section class="stats-grid" aria-label="Task overview">
+        <article class="stat-card">
+          <div class="stat-top"><span>Total tasks</span><span class="stat-icon purple">▤</span></div>
+          <div class="stat-number">12</div>
+          <div class="stat-foot"><span class="stat-dot purple-dot"></span> All your tasks in one place</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>In progress</span><span class="stat-icon orange">◷</span></div>
+          <div class="stat-number">05</div>
+          <div class="stat-foot"><span class="stat-dot orange-dot"></span> Keep the momentum going</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>Completed</span><span class="stat-icon green">✓</span></div>
+          <div class="stat-number">07</div>
+          <div class="stat-foot"><span class="stat-dot green-dot"></span> You're doing great!</div>
+        </article>
+        <article class="stat-card progress-stat">
+          <div class="stat-top"><span>Overall progress</span><span class="stat-icon pink">↗</span></div>
+          <div class="progress-number">58<span>%</span></div>
+          <div class="progress-track"><span style="width:58%"></span></div>
+          <div class="stat-foot">7 of 12 tasks completed</div>
+        </article>
+      </section>
+
+      <div class="content-grid">
+        <section class="panel tasks-panel" id="all-tasks">
+          <div class="panel-heading">
+            <div><h2>My tasks</h2><p>Keep track of what matters today.</p></div>
+            <button class="text-button" type="button">View all <span>→</span></button>
+          </div>
+
+          <div class="task-toolbar">
+            <div class="tabs">
+              <a class="tab active" href="#all-tasks">All <span>12</span></a>
+              <a class="tab" href="#pending">Pending <span>5</span></a>
+              <a class="tab" href="#completed">Completed <span>7</span></a>
+            </div>
+            <button class="filter-button" type="button">☷ &nbsp; Filter</button>
+          </div>
+
+          <div class="task-list">
+            <article class="task-row">
+              <span class="task-check checked">✓</span>
+              <div class="task-main"><strong class="done-text">Review Python linked lists</strong><span>Practice insertion and deletion operations</span><div class="task-meta"><span class="tag tag-purple">Learning</span><span>◷ Today</span></div></div>
+              <span class="priority priority-high">High</span><button class="more-button" type="button" aria-label="More options">···</button>
+            </article>
+            <article class="task-row">
+              <span class="task-check"></span>
+              <div class="task-main"><strong>Build TaskFlow dashboard</strong><span>Complete the basic page structure</span><div class="task-meta"><span class="tag tag-blue">Project</span><span>◷ Today</span></div></div>
+              <span class="priority priority-medium">Medium</span><button class="more-button" type="button" aria-label="More options">···</button>
+            </article>
+            <article class="task-row">
+              <span class="task-check"></span>
+              <div class="task-main"><strong>Read database management notes</strong><span>Revise normalization and keys</span><div class="task-meta"><span class="tag tag-pink">Study</span><span>◷ Tomorrow</span></div></div>
+              <span class="priority priority-low">Low</span><button class="more-button" type="button" aria-label="More options">···</button>
+            </article>
+            <article class="task-row">
+              <span class="task-check checked">✓</span>
+              <div class="task-main"><strong class="done-text">Organize project folders</strong><span>Clean up files and update README</span><div class="task-meta"><span class="tag tag-blue">Project</span><span>◷ Yesterday</span></div></div>
+              <span class="priority priority-medium">Medium</span><button class="more-button" type="button" aria-label="More options">···</button>
+            </article>
+            <article class="task-row">
+              <span class="task-check"></span>
+              <div class="task-main"><strong>Practice stack implementation</strong><span>Implement push, pop and peek</span><div class="task-meta"><span class="tag tag-purple">Learning</span><span>◷ Dec 10</span></div></div>
+              <span class="priority priority-high">High</span><button class="more-button" type="button" aria-label="More options">···</button>
+            </article>
+          </div>
+          <div class="list-footer"><span>Showing 5 of 12 tasks</span><button type="button" class="load-more">Load more ↓</button></div>
+        </section>
+
+        <aside class="right-column">
+          <section class="panel add-panel">
+            <div class="panel-heading"><div><h2>Quick add</h2><p>Got something in mind?</p></div><span class="quick-icon">＋</span></div>
+            <form class="quick-form" action="#" method="get">
+              <label for="task-title">Task name</label>
+              <input id="task-title" name="title" type="text" placeholder="What needs to be done?">
+              <label for="task-category">Category</label>
+              <select id="task-category" name="category">
+                <option value="">Choose a category</option>
+                <option>Learning</option><option>Project</option><option>Personal</option><option>Study</option>
+              </select>
+              <div class="form-two">
+                <div><label for="task-priority">Priority</label><select id="task-priority" name="priority"><option>Medium</option><option>High</option><option>Low</option></select></div>
+                <div><label for="task-date">Due date</label><input id="task-date" name="due_date" type="date"></div>
+              </div>
+              <button class="primary-button full-button" type="button">＋ Add task</button>
+              <p class="form-note">Frontend preview — task saving will be connected to Python.</p>
+            </form>
+          </section>
+
+          <section class="panel focus-panel" id="focus">
+            <div class="focus-heading"><div><span class="focus-sparkle">✦</span><h2>Daily focus</h2></div><span class="focus-date">TODAY</span></div>
+            <p class="focus-quote">“Focus on being productive instead of busy.”</p>
+            <div class="focus-bottom"><span>Today's goal</span><strong>3 tasks</strong></div>
+            <div class="mini-progress"><span></span></div>
+            <p class="focus-caption">1 of 3 focus tasks completed</p>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="page-footer"><span>Made for your next small win.</span><span>TaskFlow <b>·</b> Stay organized, stay focused.</span></footer>
+    </main>
+  </div>
+</body>
+</html>
