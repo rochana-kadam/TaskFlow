@@ -1,4 +1,4 @@
-* {
+/* * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -271,4 +271,4 @@ h1 span { color: #f0b95f; font-size: 22px; }
   .priority { display: none; }
   .tabs { gap: 12px; }
   .page-footer { gap: 8px; flex-direction: column; }
-}
+} */
