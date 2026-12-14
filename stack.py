@@ -17,10 +17,11 @@ class Stack:
     def pop(self):
         if self.is_empty():
             print("stack is empty")
-            return
+            return None
         else:
             temp=self.top
             self.top = self.top.next
+            temp.next = None
             return temp
 
     def peek(self):

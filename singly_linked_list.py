@@ -42,8 +42,10 @@ class SLL:
             print("task not found")
             return
             
-        print("task found")
-        print(temp.task_name)
+        # print("task found")
+        # print(temp.task_name)
+
+        return temp
 
 
     def delete(self,did):
@@ -92,6 +94,7 @@ class SLL:
                 return
              
             temp.priority=new_priority 
+            return temp
                  
 
 sll=SLL()
