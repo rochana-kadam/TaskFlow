@@ -35,9 +35,6 @@ class CircularSLL:
             temp=temp.next
 
 
-    def next_task(self):
-        pass
-
     def search(self, sid):
         if self.head is None:
             print("List is empty")
